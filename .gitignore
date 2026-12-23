@@ -1,0 +1,9 @@
+node_modules
+dist
+data-store
+.env
+*.log
+# Third-party company data: fetched by each install, not redistributed here
+public/data/companies.json
+public/data/universe.json
+.DS_Store
